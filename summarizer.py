@@ -31,7 +31,7 @@ def summarize_text(text_to_summarize,api_key):
      """
     print("\n just wait few seconds summarize processing...")
     responce = client.models.generate_content(
-        model="gemini-3.6-flash", contents=prompt
+        model="gemini-3.5-flash-lite", contents=prompt
     )
     return responce.text
 
